@@ -23,4 +23,3 @@ public class Vacuna {
     @Column
     private String objetivoVacuna;
 }
-s
