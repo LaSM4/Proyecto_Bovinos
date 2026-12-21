@@ -29,11 +29,11 @@ public class TratamientoMedicamento {
     private Integer duracionDias;
 
     @ManyToOne
-    @JoinColumn(name = "id_tratamiento")
+    @JoinColumn(name = "id_tratamiento, nullable = false")
     private Tratamiento tratamiento;
 
     @ManyToOne
-    @JoinColumn(name = "id_medicamento")
+    @JoinColumn(name = "id_medicamento, nullable = false")
     private Medicamento medicamento;
 
 }
