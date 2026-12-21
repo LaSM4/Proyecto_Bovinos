@@ -32,7 +32,7 @@ public class Compra {
     private Integer cantidadBovinos;
 
     @ManyToOne
-    @JoinColumn(name = "id_tercero, nullable = false")
+    @JoinColumn(name = "id_tercero", nullable = false)
     private Tercero tercero;
 
 }

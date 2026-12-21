@@ -28,10 +28,10 @@ public class CompraDetalle {
     private BigDecimal precioUnitario;
 
     @ManyToOne
-    @JoinColumn(name = "id_compra, nullable = false")
+    @JoinColumn(name = "id_compra", nullable = false)
     private Compra compra;
 
     @ManyToOne
-    @JoinColumn(name = "id_animal, nullable = false")
+    @JoinColumn(name = "id_animal", nullable = false)
     private Animal animal;
 }

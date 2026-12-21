@@ -28,11 +28,11 @@ public class MovimientoLote {
     private String razonMovimiento;
 
     @ManyToOne
-    @JoinColumn(name = "id_animal, nullable = false")
+    @JoinColumn(name = "id_animal", nullable = false)
     private Animal animal;
 
     @ManyToOne
-    @JoinColumn(name = "id_lote, nullable = false")
+    @JoinColumn(name = "id_lote", nullable = false)
     private Lote lote;
 
 }

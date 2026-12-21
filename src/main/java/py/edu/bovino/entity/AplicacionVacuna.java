@@ -25,11 +25,11 @@ public class AplicacionVacuna {
     private LocalDate fechaAplicacion;
 
     @ManyToOne
-    @JoinColumn(name = "id_animal, nullable = false")
+    @JoinColumn(name = "id_animal", nullable = false)
     private Animal animal;
 
     @ManyToOne
-    @JoinColumn(name = "id_vacuna, nullable = false")
+    @JoinColumn(name = "id_vacuna", nullable = false)
     private Vacuna vacuna;
 
 }

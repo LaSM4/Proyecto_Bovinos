@@ -29,7 +29,7 @@ public class Venta {
     private BigDecimal totalVenta;
 
     @ManyToOne
-    @JoinColumn(name = "id_tercero, nullable = false")
+    @JoinColumn(name = "id_tercero", nullable = false)
     private Tercero tercero;
 
 }

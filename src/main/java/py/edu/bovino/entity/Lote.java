@@ -26,7 +26,7 @@ public class Lote {
     private Integer capacidadLote;
 
     @ManyToOne
-    @JoinColumn(name = "id_tipo_lote, nullable = false")
+    @JoinColumn(name = "id_tipo_lote", nullable = false)
     private TipoLote tipoLote;
 
 }
