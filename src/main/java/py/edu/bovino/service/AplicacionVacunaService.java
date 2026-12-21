@@ -9,6 +9,6 @@ import py.edu.bovino.repository.AplicacionVacunaRepository;
 @RequiredArgsConstructor
 public class AplicacionVacunaService {
 
-    private final AplicacionVacunaRepository aplicacionVacunarRepository;
+    private final AplicacionVacunaRepository aplicacionVacunaRepository;
 
 }

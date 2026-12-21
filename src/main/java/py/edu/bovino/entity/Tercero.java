@@ -40,10 +40,10 @@ public class Tercero {
     @Column(length = 50)
     private String apellidoPersonaContacto;
 
-    @Column(length = 15)
+    @Column(length = 50)
     private String cargoPersonaContacto;
 
-    @Column(nullable = false, length = 25)
+    @Column(length = 25)
     private String banco;
 
     @Column(length = 100)
