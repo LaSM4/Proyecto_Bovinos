@@ -33,7 +33,7 @@ public class Tercero {
     @Column(nullable = false, length = 25)
     private String telefono;
 
-    @Column(length = 40, unique = true)
+    @Column(length = 40)
     private String mail;
 
     @Column(length = 50)
