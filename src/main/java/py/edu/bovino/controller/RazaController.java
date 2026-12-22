@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import py.edu.bovino.dto.request.RazaRequest;
 import py.edu.bovino.dto.response.RazaResponse;
@@ -34,7 +35,7 @@ public class RazaController {
     }
 
     @PostMapping
-    public ResponseEntity<RazaResponse> crear(@RequestBody RazaRequest request) {
+    public ResponseEntity<RazaResponse> crear(@Valid @RequestBody RazaRequest request) {
         return ResponseEntity.status(HttpStatus.CREATED).body(razaService.crear(request));
     }
 }
